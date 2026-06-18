@@ -1,0 +1,18 @@
+{
+    "nom_modele": "LSTM_SMS",
+    "date_sauvegarde": "2026-06-04 08:14:07",
+    "type_donnees": "SMS",
+    "lookback": 24,
+    "architecture": {
+        "couche1": "LSTM(64, return_sequences=True)",
+        "dropout1": "0.2",
+        "couche2": "LSTM(32, return_sequences=False)",
+        "dropout2": "0.2",
+        "couche3": "Dense(16, relu)",
+        "couche4": "Dense(1)"
+    },
+    "normalisation": {
+        "data_min": 308946.0,
+        "data_max": 75802561.0
+    }
+}
